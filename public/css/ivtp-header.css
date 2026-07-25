@@ -1,0 +1,194 @@
+/**
+ * Header : logo à gauche, menu centré, recherche à droite, sous-menus verticaux.
+ */
+@media (min-width: 992px) {
+    .header-middle-area .ivtp-header-middle {
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+        position: relative;
+        min-height: 77px;
+    }
+
+    .header-middle-area .ivtp-header-logo {
+        order: 1;
+        flex: 0 0 auto;
+        width: auto;
+        max-width: 160px;
+        text-align: left;
+        height: auto;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        margin-right: 8px;
+    }
+
+    .header-middle-area .ivtp-header-logo img {
+        max-height: 52px;
+        width: auto;
+        max-width: 100%;
+        display: inline-block;
+    }
+
+    .header-middle-area .ivtp-header-middle .mobile-menu {
+        order: 2;
+        flex: 1 1 auto;
+        min-width: 0;
+        width: auto;
+        max-width: none;
+        float: none;
+        padding-left: 0;
+        padding-right: 0;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 77px;
+    }
+
+    .header-middle-area .main-menu {
+        width: 100%;
+        position: relative;
+        min-height: 77px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .header-middle-area .rs-menu {
+        position: relative;
+        float: none !important;
+        width: auto;
+        max-width: 100%;
+        transform: none;
+        left: auto;
+        top: auto;
+    }
+
+    .header-middle-area .rs-menu ul.nav-menu {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        align-items: stretch;
+        float: none !important;
+        width: auto;
+        margin: 0 auto;
+        padding: 0;
+        white-space: nowrap;
+        text-align: center;
+        position: relative;
+    }
+
+    .header-middle-area .rs-menu ul.nav-menu > li {
+        display: block !important;
+        float: none !important;
+        flex: 0 0 auto;
+        position: relative;
+    }
+
+    .header-middle-area .rs-menu > ul.nav-menu > li > a,
+    .header-middle-area .rs-menu .nav-menu > li > a {
+        padding: 26px 7px !important;
+        font-size: 11px !important;
+        line-height: 1.15 !important;
+        white-space: nowrap;
+        letter-spacing: 0;
+    }
+
+    /* Recherche : dernier item, extrême droite */
+    .header-middle-area .ivtp-nav-search {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .header-middle-area .ivtp-nav-search > a {
+        padding: 26px 12px !important;
+        color: #ffffff;
+        display: inline-block;
+    }
+
+    .header-middle-area .ivtp-nav-search > a:hover {
+        color: #fbc02d;
+    }
+
+    /* Sous-menus verticaux (annule le flex / inline-block du thème) */
+    .header-middle-area .rs-menu ul.sub-menu {
+        display: none;
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        position: absolute !important;
+        top: 100% !important;
+        left: 0 !important;
+        width: auto !important;
+        min-width: 240px;
+        white-space: normal;
+        text-align: left;
+    }
+
+    .header-middle-area .rs-menu li:hover > ul.sub-menu,
+    .header-middle-area .rs-menu li:focus > ul.sub-menu {
+        display: block !important;
+    }
+
+    .header-middle-area .rs-menu ul.sub-menu > li {
+        display: block !important;
+        float: none !important;
+        width: 100% !important;
+    }
+
+    .header-middle-area .rs-menu ul.sub-menu > li > a {
+        display: block !important;
+        white-space: normal;
+        width: 100% !important;
+        padding: 10px 14px !important;
+        font-size: 13px !important;
+    }
+
+    .header-middle-area .main-menu .search {
+        display: none;
+    }
+}
+
+@media (min-width: 1200px) {
+    .header-middle-area .ivtp-header-logo {
+        max-width: 180px;
+    }
+
+    .header-middle-area .rs-menu > ul.nav-menu > li > a,
+    .header-middle-area .rs-menu .nav-menu > li > a {
+        padding: 28px 9px !important;
+        font-size: 12px !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    .header-middle-area .rs-menu > ul.nav-menu > li > a,
+    .header-middle-area .rs-menu .nav-menu > li > a {
+        padding: 28px 11px !important;
+        font-size: 13px !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .header-middle-area .ivtp-header-middle {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header-middle-area .ivtp-header-logo {
+        order: -1;
+        text-align: center;
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .header-middle-area .ivtp-nav-search {
+        position: static;
+        transform: none;
+    }
+
+    .header-middle-area .rs-menu ul.nav-menu {
+        padding-right: 0;
+    }
+}
